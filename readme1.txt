@@ -7,7 +7,7 @@ Este proyecto analiza la variación del precio spot de la energía eléctrica en
 ## Requisitos
 
 Debe tener **Python 3** instalado (o usar Google Colab).
-
+Descargar los archivos necesarios desde el repositorio de github
 Antes de ejecutar el código, asegúrese de tener instaladas las siguientes librerías:
 
 pip install pandas scikit-learn matplotlib requests numpy
@@ -73,3 +73,4 @@ El código está organizado en las siguientes secciones:
 ### En entorno local:
 1. Coloque los archivos en la misma carpeta que el script `.py`.
 2. Ejecute el script con:
+
